@@ -1,0 +1,149 @@
+:root {
+  --bg: #19191a;
+  --bg-2: #1f1f21;
+  --panel: #232325;
+  --panel-2: #2a2a2d;
+  --hover: #303034;
+  --sel: #3b3d42;
+  --line: #2e2e31;
+  --text: #cdcdcf;
+  --text-2: #9a9a9e;
+  --dim: #6c6c71;
+  --hi: #ececee;
+  --track: #3a3a3e;
+  --fill: #8d8d92;
+  --danger: #c0625b;
+  --font: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font: 12px/1.35 var(--font);
+  overflow: hidden;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  height: 100%;
+}
+
+button {
+  font: inherit;
+  color: var(--text);
+  background: var(--panel-2);
+  border: 1px solid transparent;
+  border-radius: 3px;
+  padding: 3px 9px;
+  cursor: default;
+  white-space: nowrap;
+}
+button:hover:not(:disabled) {
+  background: var(--hover);
+  color: var(--hi);
+}
+button:disabled {
+  opacity: 0.4;
+}
+button.ghost {
+  background: transparent;
+}
+button.ghost:hover:not(:disabled) {
+  background: var(--hover);
+}
+button.on {
+  background: var(--sel);
+  color: var(--hi);
+}
+button.primary {
+  background: #d9d9db;
+  color: #1a1a1b;
+}
+button.primary:hover:not(:disabled) {
+  background: #f0f0f2;
+  color: #000;
+}
+
+input,
+select {
+  font: inherit;
+  color: var(--text);
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 3px 6px;
+  outline: none;
+}
+input:focus,
+select:focus {
+  border-color: #55555a;
+}
+input[type="checkbox"] {
+  accent-color: #bdbdc0;
+  margin: 0 5px 0 0;
+  vertical-align: -2px;
+}
+input[type="range"] {
+  accent-color: #a8a8ac;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #3a3a3e;
+  border-radius: 5px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #4a4a4f;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.muted {
+  color: var(--text-2);
+}
+.dim {
+  color: var(--dim);
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.grow {
+  flex: 1;
+}
+.scroll {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+.section-title {
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--text-2);
+  text-transform: uppercase;
+}
+.kbd {
+  font-size: 10px;
+  color: var(--dim);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 0 3px;
+}

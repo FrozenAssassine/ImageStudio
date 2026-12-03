@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "imagestudio": {
+      "command": "node",
+      "args": ["mcp/server.mjs"]
+    }
+  }
+}
